@@ -1,1 +1,1 @@
-# Bayes' Rule and Bayesian Inference
+# Bayesian Inference
