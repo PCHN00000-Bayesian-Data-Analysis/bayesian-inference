@@ -1,0 +1,20 @@
+# See docs at: https://mystmd.org/guide/frontmatter
+version: 1
+project:
+  id: 1d7c63c0-bb21-49f2-bfbd-e2f21bf9bd34
+  title: Bayesian Inference
+  # description:
+  # keywords: []
+  authors: Martyn McFarquhar
+  github: https://github.com/PCHN00000-Bayesian-Data-Analysis/bayesian-inference
+  # To autogenerate a Table of Contents, run "jupyter book init --write-toc"
+  toc:
+    - file: 0.intro.ipynb
+    - file: 1.research-questions.ipynb
+    - file: 2.NHST-new-stats-bayes-comparison.ipynb
+    - file: summary
+site:
+  template: book-theme
+  logo: images/logo.png
+  logo_dark: images/logo-dark.png
+  logo_url: https://canvas.manchester.ac.uk/courses/
